@@ -1,0 +1,102 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.loading,
+.error {
+  flex: 1 0 100%;
+  margin: 0;
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.select {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: min(100%, 240px);
+}
+
+.label {
+  font-weight: 600;
+}
+
+.selectButton,
+.primary,
+.secondary {
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.selectButton {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 220px;
+  border: 1px solid #cfc8bb;
+  background: #fff;
+}
+
+.primary {
+  border: 0;
+  background: #1f3b2d;
+  color: #fff;
+}
+
+.secondary {
+  border: 1px solid #cfc8bb;
+  background: #fff;
+}
+
+.selectButton[data-focus-visible],
+.primary[data-focus-visible],
+.secondary[data-focus-visible] {
+  outline: 3px solid #1f3b2d;
+  outline-offset: 2px;
+}
+
+.selectButton[data-disabled],
+.primary[data-disabled],
+.secondary[data-disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.popover {
+  min-width: var(--trigger-width);
+  background: #fff;
+  border: 1px solid #cfc8bb;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+}
+
+.listBox {
+  outline: none;
+  padding: 0.35rem;
+}
+
+.option {
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.option[data-focused],
+.option[data-hovered] {
+  background: #efeae2;
+}

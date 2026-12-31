@@ -1,0 +1,28 @@
+.page {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+
+.header h1 {
+  margin: 0 0 0.35rem;
+}
+
+.header p {
+  margin: 0;
+  color: #5c564c;
+}
+
+.sentinel {
+  height: 1px;
+}
+
+.end {
+  margin: 1.25rem 0 0;
+  text-align: center;
+  color: #5c564c;
+}
