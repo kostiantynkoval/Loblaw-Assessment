@@ -1,0 +1,26 @@
+:root {
+  color-scheme: light;
+  --background: #f6f3ee;
+  --foreground: #1c1915;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+button,
+select {
+  font: inherit;
+}

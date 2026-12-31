@@ -1,0 +1,44 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.rich {
+  grid-column: 1 / -1;
+}
+
+.loadingCopy {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-weight: 600;
+}
+
+.skeleton {
+  min-height: 280px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #efeae2 0%, #f7f3ea 50%, #efeae2 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s linear infinite;
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
